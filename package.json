@@ -2,6 +2,7 @@
   "dependencies": {
     "@google/genai": "latest",
     "express": "^4.19.2",
-    "node-telegram-bot-api": "^0.66.0"
+    "node-telegram-bot-api": "^0.66.0",
+    "node-cron": "^3.0.3"
   }
 }
